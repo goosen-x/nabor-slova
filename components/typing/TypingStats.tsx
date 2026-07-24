@@ -42,7 +42,7 @@ const TypingStats: React.FC<TypingStatsProps> = ({
   );
 
   return (
-    <div className={cn('flex gap-2', className)}>
+    <div className={cn('grid grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-7', className)}>
       <StatBox
         label='WPM'
         value={stats.wpm}
